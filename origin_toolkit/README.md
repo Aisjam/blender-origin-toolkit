@@ -1,6 +1,10 @@
 # Origin Toolkit 1.0.0
 
-Use the point that should meet a spawn coordinate, stay fixed during a scale, or form the centre of a rotation. The custom buttons change each object's origin while keeping its base geometry in place. They leave the 3D cursor alone.
+Setting an object’s origin is one of those jobs that has me jumping all over Blender. I’m in the Object menu one minute, digging through Options for Affect Only Origins the next, then hopping into Edit Mode to snap the 3D cursor to a selection.
+
+When I’m building game assets, I do this a lot. I want a column to spawn with its base on the ground, a door to swing on its hinges and a floating platform to keep its landing surface at the same height when I scale it.
+
+So I built Origin Toolkit to put the controls I use most in one panel. I can snap an origin straight to the bounds of an object, a world axis or the centre of selected geometry, all while leaving the mesh and my 3D cursor where I put them.
 
 ## Install
 
