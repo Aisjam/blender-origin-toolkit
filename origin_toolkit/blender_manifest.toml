@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "origin_toolkit"
+version = "1.0.0"
+name = "Origin Toolkit"
+tagline = "Place pivots on bounds, world axes and selected mesh geometry"
+maintainer = "Aisjam"
+type = "add-on"
+tags = ["Object", "Modeling"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/", ".*", "*.pyc", "*.zip"]
